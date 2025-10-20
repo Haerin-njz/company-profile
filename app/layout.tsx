@@ -8,8 +8,8 @@ const inter = Inter({ subsets: ['latin'] });
 
 
 export const metadata: Metadata = {
-  title: 'CodeCraft Solutions',
-  description: 'Building the Future of Web',
+  title: 'Dapur Api',
+  description: 'Building the Future Kitchen',
 };
 
 
